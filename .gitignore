@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# storage (uploads and generated files)
+/storage/
+
+# fonts (need to download separately)
+/public/fonts/*.ttf
+/public/fonts/*.otf

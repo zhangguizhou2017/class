@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
+  // better-sqlite3 是 native 模块，需要在 server 端外部化
+  serverExternalPackages: ['better-sqlite3', '@react-pdf/renderer'],
+}
 
-export default nextConfig;
+export default nextConfig

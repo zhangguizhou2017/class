@@ -1,0 +1,16 @@
+import Anthropic from '@anthropic-ai/sdk'
+
+let client: Anthropic | null = null
+
+export function getAIClient(): Anthropic {
+  if (!client) {
+    const apiKey = process.env.ANTHROPIC_API_KEY
+    if (!apiKey) {
+      throw new Error('ANTHROPIC_API_KEY 未配置，请在环境变量中设置')
+    }
+    client = new Anthropic({ apiKey })
+  }
+  return client
+}
+
+export const AI_MODEL = 'claude-sonnet-4-20250514'
